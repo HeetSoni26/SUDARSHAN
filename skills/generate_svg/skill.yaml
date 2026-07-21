@@ -1,0 +1,23 @@
+name: generate_svg
+version: 1.0
+description: Generate a simple SVG illustration from a short description.
+category: creative
+parameters:
+  - name: description
+    type: string
+    required: true
+    description: Visual description to render.
+  - name: width
+    type: integer
+    required: false
+    description: SVG width.
+  - name: height
+    type: integer
+    required: false
+    description: SVG height.
+  - name: title
+    type: string
+    required: false
+    description: Optional visible title.
+entrypoint: main.py
+origin_note: "Implemented from scratch, inspired by template-based SVG generators in open-source creative AI projects."

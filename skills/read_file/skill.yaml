@@ -1,0 +1,15 @@
+name: read_file
+version: 1.0
+description: Read a UTF-8 text file from inside the project workspace.
+category: file
+parameters:
+  - name: path
+    type: string
+    required: true
+    description: File path relative to the project root.
+  - name: max_chars
+    type: integer
+    required: false
+    description: Maximum characters to return.
+entrypoint: main.py
+origin_note: "Implemented from scratch, inspired by file-read tools in open-source coding assistants."

@@ -1,0 +1,11 @@
+name: prompt_leak_check
+version: 1.0
+description: Check text for leaked system prompts, credentials, tokens, and hidden instructions.
+category: security
+parameters:
+  - name: prompt
+    type: string
+    required: true
+    description: Prompt or text to inspect.
+entrypoint: main.py
+origin_note: "Implemented from scratch, inspired by public system-prompt leak detection projects."

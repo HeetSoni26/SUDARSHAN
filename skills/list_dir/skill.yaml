@@ -1,0 +1,19 @@
+name: list_dir
+version: 1.0
+description: List files and folders under a path inside the project workspace.
+category: file
+parameters:
+  - name: path
+    type: string
+    required: false
+    description: Directory path relative to the project root.
+  - name: recursive
+    type: boolean
+    required: false
+    description: Whether to list recursively.
+  - name: max_entries
+    type: integer
+    required: false
+    description: Maximum number of entries to return.
+entrypoint: main.py
+origin_note: "Implemented from scratch, inspired by file-tree tools in open-source coding assistants."

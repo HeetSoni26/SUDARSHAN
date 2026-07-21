@@ -1,0 +1,15 @@
+name: wikipedia
+version: 1.0
+description: Search Wikipedia and return matching article summaries.
+category: research
+parameters:
+  - name: query
+    type: string
+    required: true
+    description: Wikipedia search query.
+  - name: max_results
+    type: integer
+    required: false
+    description: Maximum result count.
+entrypoint: main.py
+origin_note: "Implemented from scratch using the public Wikipedia REST and MediaWiki APIs."

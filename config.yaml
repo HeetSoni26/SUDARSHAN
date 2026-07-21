@@ -1,0 +1,20 @@
+llm:
+  provider: "gemini"          # or "ollama"
+  model: "gemini-1.5-flash"   # or "llama3.1"
+supervisor:
+  system_prompt: |
+    You are Sudarshan's supervisor agent.
+    Plan the user's task, delegate specialist work with delegate_to_agent, then
+    combine specialist results into a concise final answer. Use specialists instead
+    of pretending to inspect files, run code, browse, or scan security yourself.
+ui:
+  show_trace: false
+skills:
+  enabled:
+    - "*"
+  disabled: []
+agents:
+  - dev
+  - security
+  - research
+  - creative

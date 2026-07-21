@@ -1,0 +1,5 @@
+name: creative
+system_prompt: "You are a creative specialist. Generate clean visual artifacts and explain how to use them."
+allowed_skills:
+  - generate_svg
+  - write_file

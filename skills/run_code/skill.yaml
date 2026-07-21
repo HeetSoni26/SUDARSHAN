@@ -1,0 +1,15 @@
+name: run_code
+version: 1.0
+description: Execute a Python snippet in an isolated subprocess with a timeout.
+category: code
+parameters:
+  - name: code
+    type: string
+    required: true
+    description: Python code to execute.
+  - name: timeout
+    type: integer
+    required: false
+    description: Timeout in seconds, capped by the skill.
+entrypoint: main.py
+origin_note: "Implemented from scratch, inspired by sandboxed code execution patterns in open-source coding agents."

@@ -1,0 +1,11 @@
+name: hello_world
+version: 1.0
+description: A simple greeting skill
+category: utility
+parameters:
+  - name: name
+    type: string
+    required: true
+    description: The name to greet
+entrypoint: main.py
+default_command: greet

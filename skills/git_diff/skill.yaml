@@ -1,0 +1,15 @@
+name: git_diff
+version: 1.0
+description: Show git diff for the project workspace.
+category: code
+parameters:
+  - name: path
+    type: string
+    required: false
+    description: Optional file or directory path relative to the project root.
+  - name: max_chars
+    type: integer
+    required: false
+    description: Maximum characters to return.
+entrypoint: main.py
+origin_note: "Implemented from scratch, inspired by version-control helpers in open-source coding assistants."
